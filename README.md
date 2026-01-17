@@ -105,10 +105,10 @@ This project is licensed under the [MIT License](LICENSE) - see the LICENSE file
 
 ## 👤 Author
 
-**Your Name**
+**Mathew Ekuwam**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@mathewekuwam](https://github.com/mathewekuwam)
+- Email: matthewekuwam1999@gmail.com
 
 ## 🙏 Acknowledgments
 
