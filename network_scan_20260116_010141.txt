@@ -1,0 +1,80 @@
+
+==========================================================================================
+ADVANCED NETWORK SCAN REPORT
+==========================================================================================
+Scan Time: 2026-01-16 01:01:27
+Your IP: 192.168.0.110
+Gateway: 192.168.0.1
+Subnet: 192.168.0.0/24
+Duration: 14.41 seconds
+
+Devices Online: 6
+New Devices: 0
+Removed Devices: 0
+
+==========================================================================================
+DISCOVERED DEVICES
+==========================================================================================
+
+
+🌐 Gateway/Router
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.1
+MAC Address: 58:D9:D5:A3:0E:B0
+Hostname:    Unknown
+Vendor:      Tenda Technology Co.,Ltd.Dongguan branch
+Last Seen:   2026-01-16 01:01:32
+
+Open Ports:
+  • Port    80 - HTTP
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.100
+MAC Address: C0:B5:CD:BD:13:B5
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:01:33
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.101
+MAC Address: BC:FA:B8:CF:1D:02
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:01:33
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.103
+MAC Address: A2:F9:50:97:CF:BD
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:01:33
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.104
+MAC Address: 3E:57:64:E5:37:B2
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:01:33
+
+
+💻 This Computer
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.110
+MAC Address: Unknown
+Hostname:    DESKTOP-BPUUIO9
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:01:28
+
+Open Ports:
+  • Port   445 - SMB
+
+
+==========================================================================================

@@ -1,0 +1,71 @@
+
+==========================================================================================
+ADVANCED NETWORK SCAN REPORT
+==========================================================================================
+Scan Time: 2026-01-17 12:07:28
+Your IP: 192.168.0.110
+Gateway: 192.168.0.1
+Subnet: 192.168.0.0/24
+Duration: 14.10 seconds
+
+Devices Online: 5
+New Devices: 2
+Removed Devices: 0
+
+==========================================================================================
+DISCOVERED DEVICES
+==========================================================================================
+
+
+🌐 Gateway/Router
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.1
+MAC Address: 58:D9:D5:A3:0E:B0
+Hostname:    Unknown
+Vendor:      Tenda Technology Co.,Ltd.Dongguan branch
+Last Seen:   2026-01-17 12:07:34
+
+Open Ports:
+  • Port    80 - HTTP
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.100
+MAC Address: C0:B5:CD:BD:13:B5
+Hostname:    Unknown
+Vendor:      Huawei Device Co., Ltd. 📱
+Last Seen:   2026-01-17 12:07:35
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.101
+MAC Address: BC:FA:B8:CF:1D:02
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-17 12:07:35
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.104
+MAC Address: 3E:57:64:E5:37:B2
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-17 12:07:34
+
+
+💻 This Computer
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.110
+MAC Address: Unknown
+Hostname:    DESKTOP-BPUUIO9
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-17 12:07:30
+
+Open Ports:
+  • Port   445 - SMB
+
+
+==========================================================================================

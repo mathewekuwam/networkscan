@@ -1,0 +1,9 @@
+IP,MAC,Hostname,Vendor,Device Type,Status,Open Ports,Last Seen
+172.16.21.1,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,🌐 Gateway/Router,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:25
+172.16.21.2,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:25
+172.16.21.4,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:25
+172.16.21.5,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:35:25
+172.16.21.6,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:25
+172.16.21.7,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:25
+172.16.21.118,Unknown,DESKTOP-BPUUIO9,Unknown Vendor,💻 This Computer,Online,445/SMB,2026-01-16 01:35:21
+172.16.21.148,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:35:27

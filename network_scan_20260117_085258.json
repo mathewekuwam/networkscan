@@ -1,0 +1,516 @@
+{
+  "network_info": {
+    "scan_time": "2026-01-17 08:52:38",
+    "local_ip": "192.168.0.110",
+    "gateway": "192.168.0.1",
+    "subnet": "192.168.0.0/24",
+    "total_devices": 5,
+    "online_devices": 5,
+    "new_devices_count": 3,
+    "removed_devices_count": 22,
+    "scan_duration": "19.30 seconds"
+  },
+  "devices": [
+    {
+      "ip": "192.168.0.1",
+      "hostname": "Unknown",
+      "mac_address": "58:D9:D5:A3:0E:B0",
+      "vendor": "Tenda Technology Co.,Ltd.Dongguan branch",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:46",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        }
+      ],
+      "device_type": "\ud83c\udf10 Gateway/Router"
+    },
+    {
+      "ip": "192.168.0.100",
+      "hostname": "Unknown",
+      "mac_address": "C0:B5:CD:BD:13:B5",
+      "vendor": "Huawei Device Co., Ltd. \ud83d\udcf1",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:49",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.101",
+      "hostname": "Unknown",
+      "mac_address": "BC:FA:B8:CF:1D:02",
+      "vendor": "Guangzhou\u00a0Shiyuan\u00a0Electronic\u00a0Technology\u00a0Company\u00a0Limited",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:49",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.104",
+      "hostname": "Unknown",
+      "mac_address": "3E:57:64:E5:37:B2",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:50",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.110",
+      "hostname": "DESKTOP-BPUUIO9",
+      "mac_address": "Unknown",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:45",
+      "open_ports": [
+        {
+          "port": 445,
+          "service": "SMB"
+        }
+      ],
+      "device_type": "\ud83d\udcbb This Computer"
+    }
+  ],
+  "new_devices": [
+    {
+      "ip": "192.168.0.100",
+      "hostname": "Unknown",
+      "mac_address": "C0:B5:CD:BD:13:B5",
+      "vendor": "Huawei Device Co., Ltd. \ud83d\udcf1",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:49",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.101",
+      "hostname": "Unknown",
+      "mac_address": "BC:FA:B8:CF:1D:02",
+      "vendor": "Guangzhou\u00a0Shiyuan\u00a0Electronic\u00a0Technology\u00a0Company\u00a0Limited",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:49",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.104",
+      "hostname": "Unknown",
+      "mac_address": "3E:57:64:E5:37:B2",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 08:52:50",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    }
+  ],
+  "removed_devices": [
+    {
+      "ip": "172.16.21.1",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:34",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83c\udf10 Gateway/Router"
+    },
+    {
+      "ip": "172.16.21.2",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.3",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.4",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:34",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.5",
+      "hostname": "Unknown",
+      "mac_address": "22:66:AD:3F:31:AC",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.7",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.11",
+      "hostname": "Unknown",
+      "mac_address": "8E:D8:11:84:E4:37",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.24",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.25",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.33",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.54",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.56",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.59",
+      "hostname": "Unknown",
+      "mac_address": "D8:32:14:B0:FC:88",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.68",
+      "hostname": "Unknown",
+      "mac_address": "04:18:D6:96:64:99",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [
+        {
+          "port": 22,
+          "service": "SSH"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.100",
+      "hostname": "Unknown",
+      "mac_address": "62:6D:4C:ED:A2:76",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:36",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.115",
+      "hostname": "Unknown",
+      "mac_address": "50:0F:F5:2F:A5:28",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:37",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.140",
+      "hostname": "Unknown",
+      "mac_address": "58:D9:D5:A3:7B:D0",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:37",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.168",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:38",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.169",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:38",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.170",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:38",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.171",
+      "hostname": "Unknown",
+      "mac_address": "8C:EC:4B:71:58:4A",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:38",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        },
+        {
+          "port": 443,
+          "service": "HTTPS"
+        },
+        {
+          "port": 8080,
+          "service": "HTTP-Alt"
+        }
+      ],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "172.16.21.225",
+      "hostname": "Unknown",
+      "mac_address": "0E:4F:74:54:EE:9E",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:37:38",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    }
+  ]
+}

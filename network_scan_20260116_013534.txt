@@ -1,0 +1,142 @@
+
+==========================================================================================
+ADVANCED NETWORK SCAN REPORT
+==========================================================================================
+Scan Time: 2026-01-16 01:35:19
+Your IP: 172.16.21.118
+Gateway: 172.16.21.1
+Subnet: 172.16.21.0/24
+Duration: 13.97 seconds
+
+Devices Online: 8
+New Devices: 0
+Removed Devices: 7
+
+==========================================================================================
+DISCOVERED DEVICES
+==========================================================================================
+
+
+🌐 Gateway/Router
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.1
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.2
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.4
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.5
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.6
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.7
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:25
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+💻 This Computer
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.118
+MAC Address: Unknown
+Hostname:    DESKTOP-BPUUIO9
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:21
+
+Open Ports:
+  • Port   445 - SMB
+
+
+📱 Network Device
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.148
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:35:27
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+==========================================================================================
+DEVICES NO LONGER ONLINE
+==========================================================================================
+
+172.16.21.5     - Unknown                        - Unknown Vendor
+172.16.21.59    - Unknown                        - Unknown Vendor
+172.16.21.68    - Unknown                        - Unknown Vendor
+172.16.21.100   - Unknown                        - Unknown Vendor
+172.16.21.115   - Unknown                        - Unknown Vendor
+172.16.21.140   - Unknown                        - Unknown Vendor
+172.16.21.225   - Unknown                        - Unknown Vendor
+
+==========================================================================================

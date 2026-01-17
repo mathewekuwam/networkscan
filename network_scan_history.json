@@ -1,0 +1,76 @@
+{
+  "last_scan": "2026-01-17 12:07:43",
+  "devices": [
+    {
+      "ip": "192.168.0.1",
+      "hostname": "Unknown",
+      "mac_address": "58:D9:D5:A3:0E:B0",
+      "vendor": "Tenda Technology Co.,Ltd.Dongguan branch",
+      "status": "Online",
+      "last_seen": "2026-01-17 12:07:34",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        }
+      ],
+      "device_type": "\ud83c\udf10 Gateway/Router"
+    },
+    {
+      "ip": "192.168.0.100",
+      "hostname": "Unknown",
+      "mac_address": "C0:B5:CD:BD:13:B5",
+      "vendor": "Huawei Device Co., Ltd. \ud83d\udcf1",
+      "status": "Online",
+      "last_seen": "2026-01-17 12:07:35",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.101",
+      "hostname": "Unknown",
+      "mac_address": "BC:FA:B8:CF:1D:02",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 12:07:35",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.104",
+      "hostname": "Unknown",
+      "mac_address": "3E:57:64:E5:37:B2",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 12:07:34",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.110",
+      "hostname": "DESKTOP-BPUUIO9",
+      "mac_address": "Unknown",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-17 12:07:30",
+      "open_ports": [
+        {
+          "port": 445,
+          "service": "SMB"
+        }
+      ],
+      "device_type": "\ud83d\udcbb This Computer"
+    }
+  ],
+  "network_info": {
+    "scan_time": "2026-01-17 12:07:28",
+    "local_ip": "192.168.0.110",
+    "gateway": "192.168.0.1",
+    "subnet": "192.168.0.0/24",
+    "total_devices": 5,
+    "online_devices": 5,
+    "new_devices_count": 2,
+    "removed_devices_count": 0,
+    "scan_duration": "14.10 seconds"
+  }
+}

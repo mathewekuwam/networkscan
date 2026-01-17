@@ -1,0 +1,98 @@
+
+==========================================================================================
+ADVANCED NETWORK SCAN REPORT
+==========================================================================================
+Scan Time: 2026-01-17 08:52:38
+Your IP: 192.168.0.110
+Gateway: 192.168.0.1
+Subnet: 192.168.0.0/24
+Duration: 19.30 seconds
+
+Devices Online: 5
+New Devices: 3
+Removed Devices: 22
+
+==========================================================================================
+DISCOVERED DEVICES
+==========================================================================================
+
+
+🌐 Gateway/Router
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.1
+MAC Address: 58:D9:D5:A3:0E:B0
+Hostname:    Unknown
+Vendor:      Tenda Technology Co.,Ltd.Dongguan branch
+Last Seen:   2026-01-17 08:52:46
+
+Open Ports:
+  • Port    80 - HTTP
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.100
+MAC Address: C0:B5:CD:BD:13:B5
+Hostname:    Unknown
+Vendor:      Huawei Device Co., Ltd. 📱
+Last Seen:   2026-01-17 08:52:49
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.101
+MAC Address: BC:FA:B8:CF:1D:02
+Hostname:    Unknown
+Vendor:      Guangzhou Shiyuan Electronic Technology Company Limited
+Last Seen:   2026-01-17 08:52:49
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.104
+MAC Address: 3E:57:64:E5:37:B2
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-17 08:52:50
+
+
+💻 This Computer
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  192.168.0.110
+MAC Address: Unknown
+Hostname:    DESKTOP-BPUUIO9
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-17 08:52:45
+
+Open Ports:
+  • Port   445 - SMB
+
+
+==========================================================================================
+DEVICES NO LONGER ONLINE
+==========================================================================================
+
+172.16.21.1     - Unknown                        - Unknown Vendor
+172.16.21.2     - Unknown                        - Unknown Vendor
+172.16.21.3     - Unknown                        - Unknown Vendor
+172.16.21.4     - Unknown                        - Unknown Vendor
+172.16.21.5     - Unknown                        - Unknown Vendor
+172.16.21.7     - Unknown                        - Unknown Vendor
+172.16.21.11    - Unknown                        - Unknown Vendor
+172.16.21.24    - Unknown                        - Unknown Vendor
+172.16.21.25    - Unknown                        - Unknown Vendor
+172.16.21.33    - Unknown                        - Unknown Vendor
+172.16.21.54    - Unknown                        - Unknown Vendor
+172.16.21.56    - Unknown                        - Unknown Vendor
+172.16.21.59    - Unknown                        - Unknown Vendor
+172.16.21.68    - Unknown                        - Unknown Vendor
+172.16.21.100   - Unknown                        - Unknown Vendor
+172.16.21.115   - Unknown                        - Unknown Vendor
+172.16.21.140   - Unknown                        - Unknown Vendor
+172.16.21.168   - Unknown                        - Unknown Vendor
+172.16.21.169   - Unknown                        - Unknown Vendor
+172.16.21.170   - Unknown                        - Unknown Vendor
+172.16.21.171   - Unknown                        - Unknown Vendor
+172.16.21.225   - Unknown                        - Unknown Vendor
+
+==========================================================================================

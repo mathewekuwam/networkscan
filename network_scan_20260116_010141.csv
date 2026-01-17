@@ -1,0 +1,7 @@
+IP,MAC,Hostname,Vendor,Device Type,Status,Open Ports,Last Seen
+192.168.0.1,58:D9:D5:A3:0E:B0,Unknown,Tenda Technology Co.,Ltd.Dongguan branch,🌐 Gateway/Router,Online,80/HTTP,2026-01-16 01:01:32
+192.168.0.100,C0:B5:CD:BD:13:B5,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:01:33
+192.168.0.101,BC:FA:B8:CF:1D:02,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:01:33
+192.168.0.103,A2:F9:50:97:CF:BD,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:01:33
+192.168.0.104,3E:57:64:E5:37:B2,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:01:33
+192.168.0.110,Unknown,DESKTOP-BPUUIO9,Unknown Vendor,💻 This Computer,Online,445/SMB,2026-01-16 01:01:28

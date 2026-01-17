@@ -1,0 +1,398 @@
+
+==========================================================================================
+ADVANCED NETWORK SCAN REPORT
+==========================================================================================
+Scan Time: 2026-01-16 01:07:24
+Your IP: 172.16.21.118
+Gateway: 172.16.21.1
+Subnet: 172.16.21.0/24
+Duration: 15.06 seconds
+
+Devices Online: 26
+New Devices: 25
+Removed Devices: 4
+
+==========================================================================================
+DISCOVERED DEVICES
+==========================================================================================
+
+
+🌐 Gateway/Router [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.1
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.2
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.3
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.4
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.5
+MAC Address: 22:66:AD:3F:31:AC
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.6
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.7
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.8
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:29
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.29
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.32
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.47
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.62
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.64
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+💻 This Computer
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.118
+MAC Address: Unknown
+Hostname:    DESKTOP-BPUUIO9
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:26
+
+Open Ports:
+  • Port   445 - SMB
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.124
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:30
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.171
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.172
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.173
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.174
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.175
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.193
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.198
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:31
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.235
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:32
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.236
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:32
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.237
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:32
+
+Open Ports:
+  • Port    53 - DNS
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+📱 Network Device [NEW] 🆕
+──────────────────────────────────────────────────────────────────────────────────────────
+IP Address:  172.16.21.239
+MAC Address: 8C:EC:4B:71:58:4A
+Hostname:    Unknown
+Vendor:      Unknown Vendor
+Last Seen:   2026-01-16 01:07:32
+
+Open Ports:
+  • Port    80 - HTTP
+  • Port   443 - HTTPS
+  • Port  8080 - HTTP-Alt
+
+
+==========================================================================================
+DEVICES NO LONGER ONLINE
+==========================================================================================
+
+192.168.0.1     - Unknown                        - Tenda Technology Co.,Ltd.Dongguan branch
+192.168.0.101   - Unknown                        - Unknown Vendor
+192.168.0.103   - Unknown                        - Unknown Vendor
+192.168.0.104   - Unknown                        - Unknown Vendor
+
+==========================================================================================

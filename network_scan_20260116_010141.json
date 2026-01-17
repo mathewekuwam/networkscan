@@ -1,0 +1,87 @@
+{
+  "network_info": {
+    "scan_time": "2026-01-16 01:01:27",
+    "local_ip": "192.168.0.110",
+    "gateway": "192.168.0.1",
+    "subnet": "192.168.0.0/24",
+    "total_devices": 6,
+    "online_devices": 6,
+    "new_devices_count": 0,
+    "removed_devices_count": 0,
+    "scan_duration": "14.41 seconds"
+  },
+  "devices": [
+    {
+      "ip": "192.168.0.1",
+      "hostname": "Unknown",
+      "mac_address": "58:D9:D5:A3:0E:B0",
+      "vendor": "Tenda Technology Co.,Ltd.Dongguan branch",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:32",
+      "open_ports": [
+        {
+          "port": 80,
+          "service": "HTTP"
+        }
+      ],
+      "device_type": "\ud83c\udf10 Gateway/Router"
+    },
+    {
+      "ip": "192.168.0.100",
+      "hostname": "Unknown",
+      "mac_address": "C0:B5:CD:BD:13:B5",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:33",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.101",
+      "hostname": "Unknown",
+      "mac_address": "BC:FA:B8:CF:1D:02",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:33",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.103",
+      "hostname": "Unknown",
+      "mac_address": "A2:F9:50:97:CF:BD",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:33",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.104",
+      "hostname": "Unknown",
+      "mac_address": "3E:57:64:E5:37:B2",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:33",
+      "open_ports": [],
+      "device_type": "\ud83d\udcf1 Network Device"
+    },
+    {
+      "ip": "192.168.0.110",
+      "hostname": "DESKTOP-BPUUIO9",
+      "mac_address": "Unknown",
+      "vendor": "Unknown Vendor",
+      "status": "Online",
+      "last_seen": "2026-01-16 01:01:28",
+      "open_ports": [
+        {
+          "port": 445,
+          "service": "SMB"
+        }
+      ],
+      "device_type": "\ud83d\udcbb This Computer"
+    }
+  ],
+  "new_devices": [],
+  "removed_devices": []
+}

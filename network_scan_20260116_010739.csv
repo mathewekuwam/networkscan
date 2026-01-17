@@ -1,0 +1,27 @@
+IP,MAC,Hostname,Vendor,Device Type,Status,Open Ports,Last Seen
+172.16.21.1,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,🌐 Gateway/Router,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.2,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.3,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.4,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.5,22:66:AD:3F:31:AC,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:07:29
+172.16.21.6,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.7,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.8,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:29
+172.16.21.29,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.32,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.47,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.62,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.64,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.118,Unknown,DESKTOP-BPUUIO9,Unknown Vendor,💻 This Computer,Online,445/SMB,2026-01-16 01:07:26
+172.16.21.124,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:30
+172.16.21.171,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.172,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.173,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.174,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.175,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.193,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.198,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:31
+172.16.21.235,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:32
+172.16.21.236,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:32
+172.16.21.237,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:32
+172.16.21.239,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:07:32

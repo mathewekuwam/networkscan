@@ -1,0 +1,17 @@
+IP,MAC,Hostname,Vendor,Device Type,Status,Open Ports,Last Seen
+172.16.21.2,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.4,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.5,22:66:AD:3F:31:AC,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:10:18
+172.16.21.8,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.11,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.59,D8:32:14:B0:FC:88,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:10:18
+172.16.21.68,04:18:D6:96:64:99,Unknown,Unknown Vendor,📱 Network Device,Online,22/SSH,2026-01-16 01:10:18
+172.16.21.115,50:0F:F5:2F:A5:28,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:10:18
+172.16.21.118,Unknown,DESKTOP-BPUUIO9,Unknown Vendor,💻 This Computer,Online,445/SMB,2026-01-16 01:10:13
+172.16.21.140,58:D9:D5:A3:7B:D0,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:10:18
+172.16.21.170,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.171,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.172,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.174,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.175,8C:EC:4B:71:58:4A,Unknown,Unknown Vendor,📱 Network Device,Online,53/DNS;80/HTTP;443/HTTPS;8080/HTTP-Alt,2026-01-16 01:10:18
+172.16.21.225,0E:4F:74:54:EE:9E,Unknown,Unknown Vendor,📱 Network Device,Online,,2026-01-16 01:10:19
